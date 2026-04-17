@@ -1,0 +1,9 @@
+geojson
+matplotlib
+scipy
+
+# for slam
+#gtsam
+
+# for visualization in 3d
+open3d

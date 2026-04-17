@@ -1,0 +1,4 @@
+*.asv
+.vscode/
+__pycache__/
+*.pickle
