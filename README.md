@@ -1,5 +1,9 @@
 
 <p align="center">
+    <!-- project badges -->
+    <a href="https://research.zenseact.com/publications/B2F-Map/">
+        <img src="https://img.shields.io/badge/Project Page-ffa"/></a>
+    <!-- paper badges -->
     <a href="https://arxiv.org/abs/2603.01673">
         <img src='https://img.shields.io/badge/arXiv-Page-aff'>
     </a>
@@ -98,7 +102,7 @@ B2F-Map
 
 For AstaZero area, we include a ground-truth HD map (lane markings) in GeoJSON format: `Data/gt_map/area2_lane_markings.geojson` (provided by [RISE](https://astazero.ri.se)).
 
-Although this repo does not provide camera images, you can pair the provided HD map with the public [vamlav-dataset](https://www.ai.se/en/ai-labs/technology-infrastructure/datasets/vamlav-dataset) (camera, LiDAR, GNSS, vehicle data from Asta Zero).
+Although this repo does not provide camera images, you can pair the provided HD map with the public [VAMLAV-dataset](https://www.ai.se/en/ai-labs/technology-infrastructure/datasets/vamlav-dataset) (camera, LiDAR, GNSS, vehicle data from Asta Zero).
 
 ## 3) Run the mapping demo
 
