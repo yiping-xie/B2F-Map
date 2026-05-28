@@ -134,7 +134,7 @@ Outputs are written to `Results/` as `.mat` files with fused B-spline control po
 # Roadmap
 
 - [x] Release code
-- [ ] Release data
+- [x] Release data
 - [ ] Compare to [MonoLaneMapping](https://github.com/HKUST-Aerial-Robotics/MonoLaneMapping)
 
 ## Citation
